@@ -1,0 +1,13 @@
+# Վիրտուալ միջավայր
+.film/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Տվյալներ (մեծ են, ներբեռնվում են Kaggle-ից)
+data/
+
+# VS Code
+.vscode/
